@@ -1,6 +1,7 @@
 export const APP_CONFIG = {
     title: "ماموریت زمین",
     subtitle: "سفری به اعماق سیاره ما",
+    description: "آزمایشگاه مجازی علوم ششم ابتدایی",
     version: "1.0.0",
 };
 
