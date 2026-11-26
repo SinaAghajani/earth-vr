@@ -1,36 +1,202 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# 🌍 ماموریت زمین | Earth Mission
 
-## Getting Started
+### آزمایشگاه مجازی و تعاملی علوم تجربی پایه ششم ابتدایی
 
-First, run the development server:
+**ماموریت زمین** یک تجربه آموزشی سه‌بعدی و تعاملی است که با هدف آموزش ساختار درونی زمین به دانش‌آموزان پایه ششم ابتدایی طراحی و توسعه داده شده است.
+
+در این پروژه، دانش‌آموزان به‌جای مطالعه صرفاً متنی، وارد یک سفر اکتشافی به اعماق زمین می‌شوند و با چهار لایه اصلی آن، ویژگی‌ها و تفاوت‌هایشان آشنا می‌شوند.
+
+---
+
+## 🚀 درباره پروژه
+
+یادگیری مفاهیم علمی زمانی عمیق‌تر می‌شود که دانش‌آموز بتواند آن‌ها را مشاهده و تجربه کند.
+
+«مأموریت زمین» با بهره‌گیری از فناوری‌های سه‌بعدی و طراحی تعاملی، محیطی شبیه به یک آزمایشگاه مجازی ایجاد می‌کند تا دانش‌آموزان بتوانند ساختار درونی سیاره زمین را به شکل جذاب‌تری کشف کنند.
+
+این پروژه با رویکرد یادگیری اکتشافی، آموزش مبتنی بر تجربه و فناوری‌های نوین آموزشی توسعه یافته است.
+
+## 🎯 اهداف آموزشی
+
+- شناخت ساختار درونی زمین
+- آشنایی با چهار لایه اصلی زمین
+- درک تفاوت ویژگی‌های فیزیکی و دمایی لایه‌ها
+- شناخت ضخامت تقریبی و ویژگی‌های هر لایه
+- تقویت کنجکاوی علمی و یادگیری اکتشافی
+- ایجاد تجربه یادگیری تعاملی و دیداری
+
+## 🌎 لایه‌های زمین
+
+| لایه       | نام انگلیسی | ویژگی                            |
+| ---------- | ----------- | -------------------------------- |
+| پوسته      | Crust       | خارجی‌ترین و نازک‌ترین لایه زمین |
+| گوشته      | Mantle      | ضخیم‌ترین لایه زمین              |
+| هسته خارجی | Outer Core  | لایه‌ای فلزی و مایع              |
+| هسته داخلی | Inner Core  | بخش مرکزی و جامد زمین            |
+
+## ✨ امکانات و قابلیت‌ها
+
+- 🌍 نمایش سه‌بعدی مدل زمین
+- 🔬 مشاهده و انتخاب لایه‌های مختلف
+- 🧩 قابلیت تفکیک لایه‌های زمین
+- 🚀 سفر اکتشافی مرحله‌به‌مرحله به اعماق زمین
+- 📚 نمایش اطلاعات و دانستنی‌های علمی
+- 🌡️ نمایش دما و ضخامت تقریبی لایه‌ها
+- 📊 نمایش میزان پیشرفت سفر آموزشی
+- 🎵 موسیقی پس‌زمینه اختصاصی
+- 📱 رابط کاربری واکنش‌گرا برای موبایل و دسکتاپ
+- 🎨 طراحی بصری با الهام از محیط فضایی و آزمایشگاه‌های علمی
+
+## 🛠️ فناوری‌های استفاده‌شده
+
+| فناوری            | کاربرد                           |
+| ----------------- | -------------------------------- |
+| Next.js           | چارچوب توسعه برنامه              |
+| React             | ساخت رابط کاربری                 |
+| TypeScript        | توسعه ساختاریافته و ایمن         |
+| Tailwind CSS      | طراحی رابط کاربری                |
+| Three.js          | رندر و نمایش سه‌بعدی             |
+| React Three Fiber | استفاده از Three.js در React     |
+| Drei              | ابزارها و امکانات تکمیلی سه‌بعدی |
+| GSAP              | انیمیشن و حرکت‌های تعاملی        |
+
+## 📂 ساختار پروژه
+
+```text
+earth-mission/
+├── app/
+│   ├── layout.tsx
+│   ├── page.tsx
+│   └── globals.css
+│
+├── components/
+│   ├── experience/
+│   │   ├── Atmosphere.tsx
+│   │   ├── EarthLayers.tsx
+│   │   ├── EarthModel.tsx
+│   │   ├── EarthScene.tsx
+│   │   ├── CameraJourney.tsx
+│   │   ├── JourneyEffects.tsx
+│   │   ├── JourneyPanel.tsx
+│   │   ├── LayerInfo.tsx
+│   │   ├── tunnel/
+│   │   └── effects/
+│   │
+│   ├── shared/
+│   │   ├── IconButton.tsx
+│   │   ├── GlassPanel.tsx
+│   │   └── BackgroundMusic.tsx
+│   │
+│   └── ui/
+│       ├── Header.tsx
+│       ├── Footer.tsx
+│       ├── CopyrightFooter.tsx
+│       ├── LayerNavigation.tsx
+│       ├── MissionIntro.tsx
+│       └── LoadingScreen.tsx
+│
+├── hooks/
+│   ├── useJourney.ts
+│   └── useResponsive.ts
+│
+├── lib/
+│   ├── constants.ts
+│   ├── earth-data.ts
+│   └── journey-data.ts
+│
+├── public/
+│   ├── models/
+│   │   └── earth.glb
+│   └── audio/
+│       └── core-music.mp3
+│
+├── types/
+│   ├── earth.ts
+│   └── journey.ts
+│
+├── package.json
+└── README.md
+```
+
+## ⚙️ راه‌اندازی پروژه
+
+### پیش‌نیازها
+
+- Node.js نسخه 20 یا بالاتر
+- npm
+- Git
+
+### ۱. دریافت پروژه
+
+```bash
+git clone https://github.com/SinaAghajani/earth-mission.git
+```
+
+### ۲. ورود به پوشه پروژه
+
+```bash
+cd earth-mission
+```
+
+### ۳. نصب وابستگی‌ها
+
+```bash
+npm install
+```
+
+### ۴. اجرای محیط توسعه
 
 ```bash
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+اکنون برنامه از طریق نشانی زیر در دسترس خواهد بود:
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+```text
+http://localhost:3000
+```
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+### ۵. ساخت نسخه نهایی
 
-## Learn More
+```bash
+npm run build
+```
 
-To learn more about Next.js, take a look at the following resources:
+---
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## 🎓 رویکرد آموزشی
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+این پروژه با تأکید بر یادگیری فعال و اکتشافی طراحی شده است.
 
-## Deploy on Vercel
+دانش‌آموز در نقش یک کاوشگر علمی قرار می‌گیرد و با عبور از ایستگاه‌های مختلف، اطلاعات مربوط به ساختار درونی زمین را کشف می‌کند.
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+این رویکرد تلاش می‌کند فاصله میان مفاهیم انتزاعی کتاب درسی و تجربه قابل مشاهده دانش‌آموز را کاهش دهد.
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+## 👨‍💻 توسعه‌دهنده
+
+**سینا آقاجانی**
+
+Frontend Developer | Educational Technology Enthusiast
+
+- GitHub: [@SinaAghajani](https://github.com/SinaAghajani)
+- LinkedIn: [Sina Aghajani](https://www.linkedin.com/in/sina-aghajani1/)
+
+## 💡 ایده‌پردازی
+
+ایده اولیه این پروژه با الهام از پیشنهادها و دیدگاه‌های آموزشی **خانم آذرجو، آموزگار پایه ششم ابتدایی** شکل گرفته است.
+
+## 📜 حق نشر
+
+© 2026 Sina Aghajani. All Rights Reserved.
+
+این پروژه با هدف توسعه و ترویج یادگیری مبتنی بر فناوری در آموزش ابتدایی طراحی شده است.
+
+---
+
+<p align="center">
+  🌍 <strong>زمین را فقط مطالعه نکن؛ آن را کشف کن!</strong>
+</p>
+
+<p align="center">
+  Made with ❤️ for Education
+</p>
